@@ -2,7 +2,6 @@ within BobLib.Vehicle.Chassis.Suspension.Linkages;
 
 model Rod
   import Modelica.SIunits;
-  
   // Geometry parameters
   parameter SIunits.Position r_a[3] "Vector from origin to frame_a, expressed in world frame" annotation(
     Evaluate = false, Dialog(group = "Geometry"));
@@ -12,7 +11,6 @@ model Rod
     Evaluate = false, Dialog(group = "Geometry"));
   parameter Boolean kinematicConstraint = true annotation(
     Evaluate = false, Dialog(group = "Geometry"));
-  
   // Visual parameters
   parameter SIunits.Length linkDiameter annotation(
     Evaluate = true, Dialog(tab="Animation"));
@@ -20,7 +18,6 @@ model Rod
     Evaluate = true, Dialog(tab="Animation"));
   parameter Boolean show_universal_axes = true annotation(
     Evaluate = true, Dialog(tab="Animation"));
-  
   // Frames
   Modelica.Mechanics.MultiBody.Interfaces.Frame_a frame_a annotation(
     Placement(transformation(origin = {-100, 0}, extent = {{-16, -16}, {16, 16}}), iconTransformation(origin = {-100, 0}, extent = {{-16, -16}, {16, 16}})));
@@ -37,7 +34,7 @@ protected
                                                              cylinderLength = jointDiameter,
                                                              cylinderDiameter = jointDiameter,
                                                              kinematicConstraint = kinematicConstraint,
-                                                             showUniversalAxes = show_universal_axes)  annotation(
+                                                             showUniversalAxes = show_universal_axes, computeRodLength = true)  annotation(
     Placement(transformation(extent = {{-20, -20}, {20, 20}})));
 
 equation
