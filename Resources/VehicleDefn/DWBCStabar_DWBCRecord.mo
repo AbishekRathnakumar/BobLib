@@ -68,7 +68,7 @@ record DWBCStabar_DWBCRecord
       wheelD = 115.844);
 
   parameter TireModel.MF52Record pFrTireModel(
-      fxCombined = TireModel.CombinedSlip.FxCombinedRecord(RBX1 = 13.0, RBX2 = 6.0, RCX1 = 1.0, REX1 = 0.0, REX2 = 0.0, RHX1 = 0.0, RVX1 = 0.0, RVX2 = 0.0),
+      fxCombined = TireModel.CombinedSlip.FxCombinedRecord(RBX1 = 13.0, RBX2 = 6.0, RCX1 = 1.0, REX1 = 0.0, REX2 = 0.0, RHX1 = 0.0),
       fxPure = TireModel.PureSlip.FxPureRecord(LFZO = 1.0, LGAX = 1.0, PCX1 = 1.65, PDX1 = 1.05, PDX2 = -0.08, PDX3 = 2.0, PKX1 = 20.27463187, PKX2 = 0.0, PKX3 = -0.1, PHX1 = 0.0, PHX2 = 0.0, PVX1 = 0.0, PVX2 = 0.0, PEX1 = 0.0, PEX2 = 0.0, PEX3 = 0.0, PEX4 = 0.0, LCX = 1.0, LMUX = 1.0, LKX = 1.0, LHX = 1.0, LVX = 1.0, LEX = 1.0, LXAL = 1.0),
       fyCombined = TireModel.CombinedSlip.FyCombinedRecord(RBY1 = 12.0, RBY2 = 6.0, RBY3 = 0.0, RCY1 = 1.0, REY1 = 0.0, REY2 = 0.0, RHY1 = 0.0, RHY2 = 0.0, RVY1 = 0.0, RVY2 = 0.0, RVY3 = 0.0, RVY4 = 0.0, RVY5 = 0.0, RVY6 = 0.0),
       fyPure = TireModel.PureSlip.FyPureRecord(LFZO = 1.0, LGAY = 1.0, PCY1 = 1.45, PDY1 = -1.05, PDY2 = 0.09, PDY3 = 3.0, PKY1 = -27.4, PKY2 = 2.0, PKY3 = 0.5, PHY1 = 0.0, PHY2 = 0.0, PHY3 = 0.03, PVY1 = 0.0, PVY2 = 0.0, PVY3 = 0.0, PVY4 = 0.0, PEY1 = 0.0, PEY2 = 0.0, PEY3 = 0.0, PEY4 = 0.0, LCY = 1.0, LMUY = 1.0, LEY = 1.0, LKY = 1.0, LHY = 1.0, LVY = 1.0, LYKA = 1.0, LVYKA = 1.0),
@@ -129,7 +129,7 @@ record DWBCStabar_DWBCRecord
       wheelD = 115.844);
 
   parameter TireModel.MF52Record pRrTireModel(
-      fxCombined = TireModel.CombinedSlip.FxCombinedRecord(RBX1 = 13.0, RBX2 = 6.0, RCX1 = 1.0, REX1 = 0.0, REX2 = 0.0, RHX1 = 0.0, RVX1 = 0.0, RVX2 = 0.0),
+      fxCombined = TireModel.CombinedSlip.FxCombinedRecord(RBX1 = 13.0, RBX2 = 6.0, RCX1 = 1.0, REX1 = 0.0, REX2 = 0.0, RHX1 = 0.0),
       fxPure = TireModel.PureSlip.FxPureRecord(LFZO = 1.0, LGAX = 1.0, PCX1 = 1.65, PDX1 = 1.05, PDX2 = -0.08, PDX3 = 2.0, PKX1 = 20.27463187, PKX2 = 0.0, PKX3 = -0.1, PHX1 = 0.0, PHX2 = 0.0, PVX1 = 0.0, PVX2 = 0.0, PEX1 = 0.0, PEX2 = 0.0, PEX3 = 0.0, PEX4 = 0.0, LCX = 1.0, LMUX = 1.0, LKX = 1.0, LHX = 1.0, LVX = 1.0, LEX = 1.0, LXAL = 1.0),
       fyCombined = TireModel.CombinedSlip.FyCombinedRecord(RBY1 = 12.0, RBY2 = 6.0, RBY3 = 0.0, RCY1 = 1.0, REY1 = 0.0, REY2 = 0.0, RHY1 = 0.0, RHY2 = 0.0, RVY1 = 0.0, RVY2 = 0.0, RVY3 = 0.0, RVY4 = 0.0, RVY5 = 0.0, RVY6 = 0.0),
       fyPure = TireModel.PureSlip.FyPureRecord(LFZO = 1.0, LGAY = 1.0, PCY1 = 1.45, PDY1 = -1.05, PDY2 = 0.09, PDY3 = 3.0, PKY1 = -27.4, PKY2 = 2.0, PKY3 = 0.5, PHY1 = 0.0, PHY2 = 0.0, PHY3 = 0.03, PVY1 = 0.0, PVY2 = 0.0, PVY3 = 0.0, PVY4 = 0.0, PEY1 = 0.0, PEY2 = 0.0, PEY3 = 0.0, PEY4 = 0.0, LCY = 1.0, LMUY = 1.0, LEY = 1.0, LKY = 1.0, LHY = 1.0, LVY = 1.0, LYKA = 1.0, LVYKA = 1.0),
