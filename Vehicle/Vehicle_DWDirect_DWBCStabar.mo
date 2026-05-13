@@ -2,62 +2,66 @@ within BobLib.Vehicle;
 
 model Vehicle_DWDirect_DWBCStabar
   import BobLib.Vehicle.Chassis.Suspension.Templates.Tire;
-  import Aero = BobLib.Resources.VehicleRecord.Aero;
   import BobLib.Resources.VehicleDefn.DWDirect_DWBCStabarRecord;
 
   // Record parameters
-  parameter Aero.CFDAeroMapRecord pAero = pVehicle.pAero;
   parameter DWDirect_DWBCStabarRecord pVehicle;
 
   extends BobLib.Vehicle.VehicleBase(
-    pAero = pAero,
+    pAero = pVehicle.pAero,
+    pSprungMass = pVehicle.pSprungMass,
+    pFrAxleMass = pVehicle.pFrAxleMass,
+    pRrAxleMass = pVehicle.pRrAxleMass,
     redeclare BobLib.Vehicle.Chassis.Chassis_LockRrSteer chassis(
-          redeclare BobLib.Vehicle.Chassis.Suspension.FrAxleDW_Direct frAxleDW(
-    pAxle = pVehicle.pFrAxleDW,
-    pRack = pVehicle.pFrRack,
-    pLeftPartialWheel = pVehicle.pFrPartialWheel,
-    pLeftDW = pVehicle.pFrDW,
-    pLeftAxleMass = pVehicle.pFrAxleMass,
-    redeclare Tire.MF52Tire leftTire(
-      pPartialWheel = pVehicle.pFrPartialWheel,
-      pTireModel = pVehicle.pFrTireModel,
-      redeclare Tire.TirePhysics.Wheel1DOF_Y wheelModel(
-        partialWheelParams = pVehicle.pFrPartialWheel,
-        wheel1DOF_YParams = pVehicle.pFrTire1DOF_YParams),
-      redeclare Tire.MF52.SlipModel.TransientSlip slipModel),
-    redeclare Tire.MF52Tire rightTire(
-      pPartialWheel = pVehicle.pFrPartialWheel,
-      pTireModel = pVehicle.pFrTireModel,
-      redeclare Tire.TirePhysics.Wheel1DOF_Y wheelModel(
-        partialWheelParams = pVehicle.pFrPartialWheel,
-        wheel1DOF_YParams = pVehicle.pFrTire1DOF_YParams),
-      redeclare Tire.MF52.SlipModel.TransientSlip slipModel)),
-          redeclare BobLib.Vehicle.Chassis.Suspension.RrAxleDW_BC_Stabar rrAxleDW(
-    pAxle = pVehicle.pRrAxleDW,
-    pRack = pVehicle.pRrRack,
-    pStabar = pVehicle.pRrStabar,
-    pLeftPartialWheel = pVehicle.pRrPartialWheel,
-    pLeftDW = pVehicle.pRrDW,
-    pLeftAxleMass = pVehicle.pRrAxleMass,
-    redeclare Tire.MF52Tire leftTire(
-      pPartialWheel = pVehicle.pRrPartialWheel,
-      pTireModel = pVehicle.pRrTireModel,
-      redeclare Tire.TirePhysics.Wheel1DOF_Y wheelModel(
-        partialWheelParams = pVehicle.pRrPartialWheel,
-        wheel1DOF_YParams = pVehicle.pRrTire1DOF_YParams),
-      redeclare Tire.MF52.SlipModel.TransientSlip slipModel),
-    redeclare Tire.MF52Tire rightTire(
-      pPartialWheel = pVehicle.pRrPartialWheel,
-      pTireModel = pVehicle.pRrTireModel,
-      redeclare Tire.TirePhysics.Wheel1DOF_Y wheelModel(
-        partialWheelParams = pVehicle.pRrPartialWheel,
-        wheel1DOF_YParams = pVehicle.pRrTire1DOF_YParams),
-      redeclare Tire.MF52.SlipModel.TransientSlip slipModel)),
-
+      pSprungMass = pVehicle.pSprungMass,
+      pVehicleCG = pVehicleCG,
+      redeclare BobLib.Vehicle.Chassis.Suspension.FrAxleDW_Direct frAxleDW(
+            pAxle = pVehicle.pFrAxleDW,
+            pRack = pVehicle.pFrRack,
+            pLeftPartialWheel = pVehicle.pFrPartialWheel,
+            pLeftDW = pVehicle.pFrDW,
+            pLeftAxleMass = pVehicle.pFrAxleMass,
+            redeclare Tire.MF52Tire leftTire(
+              pPartialWheel = pVehicle.pFrPartialWheel,
+              pTireModel = pVehicle.pFrTireModel,
+              redeclare Tire.TirePhysics.Wheel1DOF_Y wheelModel(
+                partialWheelParams = pVehicle.pFrPartialWheel,
+                wheel1DOF_YParams = pVehicle.pFrTire1DOF_YParams),
+              redeclare Tire.MF52.SlipModel.TransientSlip slipModel),
+            redeclare Tire.MF52Tire rightTire(
+              pPartialWheel = pVehicle.pFrPartialWheel,
+              pTireModel = pVehicle.pFrTireModel,
+              redeclare Tire.TirePhysics.Wheel1DOF_Y wheelModel(
+                partialWheelParams = pVehicle.pFrPartialWheel,
+                wheel1DOF_YParams = pVehicle.pFrTire1DOF_YParams),
+              redeclare Tire.MF52.SlipModel.TransientSlip slipModel)),
+      redeclare BobLib.Vehicle.Chassis.Suspension.RrAxleDW_BC_Stabar rrAxleDW(
+            pAxle = pVehicle.pRrAxleDW,
+            pRack = pVehicle.pRrRack,
+            pStabar = pVehicle.pRrStabar,
+            pLeftPartialWheel = pVehicle.pRrPartialWheel,
+            pLeftDW = pVehicle.pRrDW,
+            pLeftAxleMass = pVehicle.pRrAxleMass,
+            redeclare Tire.MF52Tire leftTire(
+              pPartialWheel = pVehicle.pRrPartialWheel,
+              pTireModel = pVehicle.pRrTireModel,
+              redeclare Tire.TirePhysics.Wheel1DOF_Y wheelModel(
+                partialWheelParams = pVehicle.pRrPartialWheel,
+                wheel1DOF_YParams = pVehicle.pRrTire1DOF_YParams),
+              redeclare Tire.MF52.SlipModel.TransientSlip slipModel),
+            redeclare Tire.MF52Tire rightTire(
+              pPartialWheel = pVehicle.pRrPartialWheel,
+              pTireModel = pVehicle.pRrTireModel,
+              redeclare Tire.TirePhysics.Wheel1DOF_Y wheelModel(
+                partialWheelParams = pVehicle.pRrPartialWheel,
+                wheel1DOF_YParams = pVehicle.pRrTire1DOF_YParams),
+              redeclare Tire.MF52.SlipModel.TransientSlip slipModel)),
       redeclare BobLib.Vehicle.Chassis.Body.FrameCompX spaceFrame(
-        frRef = chassis.frAxleDW.effectiveCenter,
-        rrRef = chassis.rrAxleDW.effectiveCenter,
-        pSprung = pVehicle.pSprungMass)));
+        frRef = {pVehicle.pFrDW.wheelCenter[1], 0, pVehicle.pFrDW.wheelCenter[3]},
+        rrRef = {pVehicle.pRrDW.wheelCenter[1], 0, pVehicle.pRrDW.wheelCenter[3]},
+        pSprungMass = pVehicle.pSprungMass,
+        torsionalStiff = pVehicle.pTorsionalStiff)
+    ));
 
   Powertrain.PTNPlaceholder ptnPlaceholder annotation(
     Placement(transformation(origin = {0, -70}, extent = {{-20, -4}, {20, 4}})));

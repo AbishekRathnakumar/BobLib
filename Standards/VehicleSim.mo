@@ -149,8 +149,7 @@ model VehicleSim
     Placement(transformation(origin = {-130, -110}, extent = {{-10, -10}, {10, 10}})));
 
   BobLib.Vehicle.Vehicle_DWBCStabar_DWBCStabar vehicle(
-    pVehicle = pVehicle,
-    pAero = pVehicle.pAero) annotation(
+    pVehicle = pVehicle) annotation(
     Placement(transformation(origin = {0, 20}, extent = {{-45, -50}, {45, 50}})));
 
   Modelica.Mechanics.MultiBody.Joints.FreeMotion cgFreeMotion(
@@ -229,7 +228,7 @@ protected
     Placement(transformation(origin = {130, -50}, extent = {{10, -10}, {10, 10}})));
 
   Modelica.Mechanics.MultiBody.Parts.Fixed cgFixed(
-    r = pVehicle.pSprungMass.rCM,
+    r = vehicle.pVehicleCG,
     animation = false) annotation(
     Placement(transformation(origin = {130, 90}, extent = {{10, -10}, {-10, 10}})));
 
@@ -453,22 +452,22 @@ equation
 
   bodyVels =
     Frames.resolve2(
-      vehicle.chassis.spaceFrame.sprungBody.frame_a.R,
-      vehicle.chassis.spaceFrame.sprungBody.v_0);
+      vehicle.chassis.sprungBody.frame_a.R,
+      vehicle.chassis.sprungBody.v_0);
 
   bodyAngularVels =
     Frames.resolve2(
-      vehicle.chassis.spaceFrame.sprungBody.frame_a.R,
-      vehicle.chassis.spaceFrame.sprungBody.w_a);
+      vehicle.chassis.sprungBody.frame_a.R,
+      vehicle.chassis.sprungBody.w_a);
 
   bodyAccels =
     Frames.resolve2(
-      vehicle.chassis.spaceFrame.sprungBody.frame_a.R,
-      vehicle.chassis.spaceFrame.sprungBody.a_0);
+      vehicle.chassis.sprungBody.frame_a.R,
+      vehicle.chassis.sprungBody.a_0);
 
   bodyAngles =
     Frames.resolve2(
-      vehicle.chassis.spaceFrame.sprungBody.frame_a.R,
+      vehicle.chassis.sprungBody.frame_a.R,
       sprungAngles.angles);
 
   leftWheelVector =
