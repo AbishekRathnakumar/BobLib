@@ -78,6 +78,7 @@ record DWBCStabar_DWBCStabarRecord
       myPure = TireModel.PureSlip.MyPureRecord(QSY1 = 0.015, QSY2 = 0.0, QSY3 = 0.0, QSY4 = 0.0, Vref = 15.0, LMY = 1.0),
       mzCombined = TireModel.CombinedSlip.MzCombinedRecord(SSZ1 = 0.0, SSZ2 = 0.0, SSZ3 = 0.0, SSZ4 = 0.0, RVY1 = 0.0, RVY2 = 0.0, RVY3 = 0.0, RVY4 = 0.0, RVY5 = 0.0, RVY6 = 0.0, LS = 1.0, LVYKA = 1.0),
       mzPure = TireModel.PureSlip.MzPureRecord(QBZ1 = 9.0, QBZ2 = -1.0, QBZ3 = 0.0, QBZ4 = 0.0, QBZ5 = 0.0, QCZ1 = 1.2, QDZ1 = 0.1, QDZ2 = -0.02, QDZ3 = 0.0, QDZ4 = 0.0, QEZ1 = 0.0, QEZ2 = 0.0, QEZ3 = 0.0, QEZ4 = 0.0, QEZ5 = 0.0, QHZ1 = 0.0, QHZ2 = 0.0, QHZ3 = 0.0, QHZ4 = 0.0, QBZ9 = 0.0, QBZ10 = 0.0, QDZ6 = 0.0, QDZ7 = 0.0, QDZ8 = -0.06, QDZ9 = 0.0, LTR = 1.0, LRES = 1.0, LKY = 1.0, LMUY = 1.0, LGAZ = 1.0),
+      relaxation = TireModel.RelaxationRecord(FNOMIN = 650.0, UNLOADED_RADIUS = pFrPartialWheel.R0, LFZO = 1.0, PTX1 = 0.0, PTX2 = 0.0, PTX3 = 0.0, PTY1 = 0.0, PTY2 = 0.0, PKY3 = 0.5, LSGKP = 1.0, LSGAL = 1.0),
       setup = TireModel.SetupRecord(FNOMIN = 650.0, FZMIN = 100.0, FZMAX = 1800.0, UNLOADED_RADIUS = pFrPartialWheel.R0));
 
   parameter Axle.AxleDW_BC_StabarRecord pRrAxleDW(
@@ -146,6 +147,7 @@ record DWBCStabar_DWBCStabarRecord
       myPure = TireModel.PureSlip.MyPureRecord(QSY1 = 0.015, QSY2 = 0.0, QSY3 = 0.0, QSY4 = 0.0, Vref = 15.0, LMY = 1.0),
       mzCombined = TireModel.CombinedSlip.MzCombinedRecord(SSZ1 = 0.0, SSZ2 = 0.0, SSZ3 = 0.0, SSZ4 = 0.0, RVY1 = 0.0, RVY2 = 0.0, RVY3 = 0.0, RVY4 = 0.0, RVY5 = 0.0, RVY6 = 0.0, LS = 1.0, LVYKA = 1.0),
       mzPure = TireModel.PureSlip.MzPureRecord(QBZ1 = 9.0, QBZ2 = -1.0, QBZ3 = 0.0, QBZ4 = 0.0, QBZ5 = 0.0, QCZ1 = 1.2, QDZ1 = 0.1, QDZ2 = -0.02, QDZ3 = 0.0, QDZ4 = 0.0, QEZ1 = 0.0, QEZ2 = 0.0, QEZ3 = 0.0, QEZ4 = 0.0, QEZ5 = 0.0, QHZ1 = 0.0, QHZ2 = 0.0, QHZ3 = 0.0, QHZ4 = 0.0, QBZ9 = 0.0, QBZ10 = 0.0, QDZ6 = 0.0, QDZ7 = 0.0, QDZ8 = -0.06, QDZ9 = 0.0, LTR = 1.0, LRES = 1.0, LKY = 1.0, LMUY = 1.0, LGAZ = 1.0),
+      relaxation = TireModel.RelaxationRecord(FNOMIN = 650.0, UNLOADED_RADIUS = pRrPartialWheel.R0, LFZO = 1.0, PTX1 = 0.0, PTX2 = 0.0, PTX3 = 0.0, PTY1 = 0.0, PTY2 = 0.0, PKY3 = 0.5, LSGKP = 1.0, LSGAL = 1.0),
       setup = TireModel.SetupRecord(FNOMIN = 650.0, FZMIN = 100.0, FZMAX = 1800.0, UNLOADED_RADIUS = pRrPartialWheel.R0));
 
   parameter MassRecord pBaseSprungMass(
